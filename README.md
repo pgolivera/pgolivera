@@ -21,7 +21,7 @@ I build products end to end: **React** and **TypeScript** on the frontend, **Rai
 
 ## 🚧 Currently Building
 
-- [**facturApp**](https://www.pgo-solutions.com.ar/productos/facturapp)  
+- [**facturApp**](https://facturapp.ar)  
   Monthly invoicing SaaS for mental health professionals in Argentina. Issues real tax invoices against ARCA (WSAA + WSFEv1) and tracks each invoice through the health insurance workflow. Rails 8 API + PostgreSQL + React 19.
 
 - [**PGO Solutions**](https://www.pgo-solutions.com.ar)  
